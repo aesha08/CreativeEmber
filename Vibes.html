@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vibes Collection | CreativeEmbers</title>
+<style>
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background: url("6.jpeg") no-repeat center center fixed;
+  background-size: cover;
+  color: #4a2e2e;
+}
+
+header {
+  text-align: center;
+  padding: 25px;
+  font-size: 2rem;
+  font-weight: bold;
+  color: white;
+  background: rgba(255,182,193,0.35);
+  backdrop-filter: blur(6px);
+  background-image: url("5.jpeg");
+  background-size: cover;
+  background-position: center;
+  border-bottom: 2px solid rgba(255,255,255,0.4);
+}
+
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  padding: 60px 20px;
+}
+
+.product-gallery {
+  flex: 1;
+  min-width: 300px;
+  max-width: 450px;
+}
+
+#mainImage {
+  width: 100%;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease;
+}
+
+#mainImage:hover {
+  transform: scale(1.05);
+}
+
+.variant-images {
+  display: flex;
+  gap: 15px;
+  margin-top: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.variant-images img {
+  width: 70px;
+  height: 70px;
+  border-radius: 12px;
+  cursor: pointer;
+  border: 2px solid rgba(255,182,193,0.5);
+  transition: 0.3s;
+}
+
+.variant-images img:hover {
+  transform: scale(1.1);
+  border-color: #ff80a6;
+}
+
+.product-details {
+  flex: 1;
+  min-width: 300px;
+  max-width: 450px;
+  background: rgba(255,240,245,0.85);
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+  backdrop-filter: blur(5px);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.product-details h2 {
+  color: #ff80a6;
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+}
+
+.price {
+  font-size: 1.4rem;
+  color: #ff4d88;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.description p {
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.buttons {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.buttons button {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.buy {
+  background-color: #ff80a6;
+  color: white;
+}
+
+.buy:hover {
+  background-color: #ff4d88;
+  transform: scale(1.05);
+}
+
+.cart {
+  background-color: white;
+  color: #ff80a6;
+  border: 2px solid #ff80a6;
+}
+
+.cart:hover {
+  background-color: #ffe6ef;
+  transform: scale(1.05);
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+  font-size: 0.9rem;
+  color: white;
+  background: rgba(255,182,193,0.3);
+}
+
+@media (max-width: 900px) {
+  .container {
+    flex-direction: column;
+    align-items: center;
+  }
+  .product-details, .product-gallery {
+    max-width: 100%;
+  }
+}
+</style>
+</head>
+<body>
+
+<header>✨ CreativeEmbers ✨</header>
+
+<div class="container">
+
+  <div class="product-gallery">
+    <img id="mainImage" src="40.jpeg" alt="Vibes Collection">
+    <div class="variant-images">
+      <img src="41.jpeg" alt="Pink" onclick="document.getElementById('mainImage').src='41.jpeg'">
+      <img src="42.jpeg" alt="Blue" onclick="document.getElementById('mainImage').src='42.jpeg'">
+      <img src="43.jpeg" alt="Purple" onclick="document.getElementById('mainImage').src='43.jpeg'">
+      <img src="44.jpeg" alt="Yellow" onclick="document.getElementById('mainImage').src='44.jpeg'">
+      <img src="45.jpeg" alt="White" onclick="document.getElementById('mainImage').src='45.jpeg'">
+      <img src="46.jpeg" alt="Black" onclick="document.getElementById('mainImage').src='46.jpeg'">
+    </div>
+  </div>
+
+  <div class="product-details">
+    <div>
+      <h2>Vibes Collection 🌈</h2>
+      <div class="price">₹159</div>
+      <div class="description">
+        <p>Each set includes 3–4 handmade bracelets made of small beads, crystal beads, and opaque beads. Perfect for matching with any outfit!</p>
+        <p>💫 Great for friendship day programs or daily wear.</p>
+	<p>✨ Level up your accessory game with our vibrant collection of handmade beaded bracelets! ✨
+
+From dreamy pinks 🩷 and ocean blues 💙 to sunny yellows 💛 and elegant purples 💜, there's a perfect color stack for every mood and outfit. Each set is uniquely designed with charming details like butterflies 🦋, flowers 🌸, and sweet little hearts🤍.
+
+Perfect for stacking, sharing with friends, or adding a pop of color to your day! 🌈 Which one is calling your name? 😍<p>
+      </div>
+    </div>
+    <div class="buttons">
+      <button class="buy">Buy Now</button>
+      <button class="cart">Add to Cart</button>
+    </div>
+  </div>
+
+</div>
+
+<footer>© 2025 CreativeEmbers | Handmade with Love 💕</footer>
+
+</body>
+</html>

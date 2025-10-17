@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CreativeEmbers | Handmade Jewelry</title>
+  <link rel="icon" type="image/jpeg" href="AH.jpeg">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+
+<style>
+
+body {
+
+  margin: 0;
+
+  font-family: 'Poppins', sans-serif;
+
+  background: url("6.jpeg") no-repeat center center fixed;
+
+  background-size: cover;
+
+  color: #4a2e2e;
+
+  overflow-x: hidden;
+
+}
+
+
+
+/* Floating Sticker */
+
+.sticker {
+
+  position: fixed;
+
+  width: 80px;
+
+  height: 80px;
+
+  background: url("3.jpeg") no-repeat center;
+
+  background-size: contain;
+
+  animation: floatSticker 8s ease-in-out infinite;
+
+  z-index: 50;
+
+  right: 40px;
+
+  bottom: 60px;
+
+  opacity: 0.9;
+
+}
+
+
+
+@keyframes floatSticker {
+
+  0% { transform: translateY(0px); }
+
+  50% { transform: translateY(-20px); }
+
+  100% { transform: translateY(0px); }
+
+}
+
+
+
+/* Header */
+
+header {
+
+  text-align: center;
+
+  font-size: 2.2rem;
+
+  font-weight: bold;
+
+  color: white;
+
+  padding: 25px;
+
+  background: rgba(255,182,193,0.35);
+
+  backdrop-filter: blur(6px);
+
+  background-image: url("5.jpeg");
+
+  background-size: cover;
+
+  background-position: center;
+
+  border-bottom: 2px solid rgba(255,255,255,0.4);
+
+  letter-spacing: 1px;
+
+  text-shadow: 1px 1px 5px rgba(0,0,0,0.3);
+
+}
+
+
+
+/* Container for products */
+
+.container {
+
+  display: grid;
+
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+
+  gap: 40px;
+
+  padding: 50px;
+
+}
+
+
+
+/* Product Card */
+
+.card {
+
+  background: rgba(255,255,255,0.7);
+
+  border-radius: 25px;
+
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+
+  text-align: center;
+
+  overflow: hidden;
+
+  transition: all 0.4s ease;
+
+  animation: fadeIn 1.5s ease forwards;
+
+  opacity: 0;
+
+  cursor: pointer;
+
+}
+
+
+
+@keyframes fadeIn {
+
+  0% { opacity: 0; transform: translateY(20px); }
+
+  100% { opacity: 1; transform: translateY(0); }
+
+}
+
+
+
+.card:hover {
+
+  transform: scale(1.06);
+
+  box-shadow: 0 15px 25px rgba(0,0,0,0.25);
+
+}
+
+
+
+/* Card Image */
+
+.card img {
+
+  width: 100%;
+
+  height: 220px;
+
+  object-fit: cover;
+
+  border-bottom: 2px solid rgba(255,192,203,0.6);
+
+}
+
+
+
+/* Card Text */
+
+.card h3 {
+
+  font-size: 1.4rem;
+
+  color: #ff4d88;
+
+  margin-top: 15px;
+
+}
+
+
+
+.card p {
+
+  padding: 0 15px 15px;
+
+  font-size: 0.95rem;
+
+  color: #4a2e2e;
+
+}
+
+
+
+/* Footer */
+
+footer {
+
+  text-align: center;
+
+  padding: 20px;
+
+  background: rgba(255,182,193,0.3);
+
+  color: white;
+
+  border-top: 2px solid rgba(255,255,255,0.3);
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+
+
+<header>✨ CreativeEmbers ✨</header>
+
+
+
+<!-- Floating Sticker -->
+
+<div class="sticker"></div>
+
+
+
+<div class="container">
+
+
+
+  <!-- 1. Butterfly Delight -->
+
+  <div class="card" onclick="window.location.href='butterfly.html'">
+
+    <img src="8.jpeg" alt="Butterfly Delight">
+
+    <h3>Butterfly Delight</h3>
+
+    <p>₹150 — Includes bracelet & necklace pair.<br>
+
+    Available in White, Black, and Pink.<br>
+
+    Handmade bead bracelet with matching necklace.</p>
+
+  </div>
+
+
+
+  <!-- 2. Shades of Butterfly -->
+
+  <div class="card" onclick="window.location.href='shades.html'">
+
+    <img src="2.jpeg" alt="Shades of Butterfly">
+
+    <h3>Shades of Butterfly</h3>
+
+    <p>₹100 each — Single bracelet in 6 color options: Pink, Blue, Red, Black, White, and Purple.<br>
+
+    Vibrant handcrafted beauty for every mood.</p>
+
+  </div>
+
+
+
+  <!-- 3. Hamper Set 1 -->
+
+  <div class="card" onclick="window.location.href='hamper1.html'">
+
+    <img src="11.jpeg" alt="Hamper Set 1">
+
+    <h3>Hamper Set 1</h3>
+
+    <p>₹129 — Includes Hairpin, Hair Clip & Cute Bracelet.<br>
+
+    Ideal for birthdays or parties.<br>
+
+    Handmade and great quality gifts.</p>
+
+  </div>
+
+
+
+  <!-- 4. Couple Evil Bracelet -->
+
+  <div class="card" onclick="window.location.href='couple.html'">
+
+    <img src="20.jpeg" alt="Couple Evil Bracelet">
+
+    <h3>Couple Evil Bracelet</h3>
+
+    <p>₹118 — Set of 2 (Black & White / Pink & Purple).<br>
+
+    Perfect for couples. Handcrafted charm bracelets.</p>
+
+  </div>
+
+
+
+  <!-- 5. Sea Shell Bracelet -->
+
+  <div class="card" onclick="window.location.href='seashell.html'">
+
+    <img src="30.jpeg" alt="Sea Shell Bracelet">
+
+    <h3>Sea Shell Bracelet</h3>
+
+    <p>₹99 — “Arises from the ocean current.”<br>
+
+    Available in Colored Corals & Ocean Current designs.<br>
+
+    Handmade with crystal beads and shell charms.</p>
+
+  </div>
+
+
+
+  <!-- 6. Vibes Collection -->
+
+  <div class="card" onclick="window.location.href='vibes.html'">
+
+    <img src="40.jpeg" alt="Vibes Collection">
+
+    <h3>Vibes Collection</h3>
+
+    <p>₹159 — Each set includes 3–4 bracelets.<br>
+
+    Great for matching dresses & friendship day gifts.<br>
+
+    Made of small, crystal & opaque beads.</p>
+
+  </div>
+
+
+
+</div>
+
+
+
+<footer>© 2025 CreativeEmbers | Handmade with Love 💕</footer>
+
+
+
+</body>
+
+</html>
+
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>CreativeEmbers | Handmade Jewelry</title>
+
+
+
+<!-- Google Font for Cursive Header -->
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+
+
+<style>
+
+body {
+
+  margin: 0;
+
+  font-family: 'Poppins', sans-serif;
+
+  background: url("6.jpeg") no-repeat center center fixed;
+
+  background-size: cover;
+
+  color: #4a2e2e;
+
+  overflow-x: hidden;
+
+}
+
+
+
+/* Floating Sticker */
+
+.sticker {
+
+  position: fixed;
+
+  width: 80px;
+
+  height: 80px;
+
+  background: url("3.jpeg") no-repeat center;
+
+  background-size: contain;
+
+  animation: floatSticker 8s ease-in-out infinite;
+
+  z-index: 50;
+
+  right: 40px;
+
+  bottom: 60px;
+
+  opacity: 0.9;
+
+}
+
+
+
+@keyframes floatSticker {
+
+  0% { transform: translateY(0px); }
+
+  50% { transform: translateY(-20px); }
+
+  100% { transform: translateY(0px); }
+
+}
+
+
+
+/* Header */
+
+header {
+
+  text-align: center;
+
+  font-family: 'Great Vibes', cursive;
+
+  font-size: 3.5rem;
+
+  color: white;
+
+  padding: 25px;
+
+  background: rgba(255,182,193,0.35);
+
+  backdrop-filter: blur(8px);
+
+  background-image: url("5.jpeg");
+
+  background-size: cover;
+
+  background-position: center;
+
+  border-bottom: 2px solid rgba(255,255,255,0.4);
+
+  letter-spacing: 1px;
+
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.3);
+
+}
+
+
+
+/* Product Grid */
+
+.container {
+
+  display: grid;
+
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+
+  gap: 40px;
+
+  padding: 60px 50px;
+
+}
+
+
+
+/* Product Card */
+
+.card {
+
+  background: rgba(255,255,255,0.7);
+
+  border-radius: 25px;
+
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+
+  text-align: center;
+
+  overflow: hidden;
+
+  transition: all 0.4s ease;
+
+  animation: fadeIn 1.5s ease forwards;
+
+  opacity: 0;
+
+  cursor: pointer;
+
+}
+
+
+
+@keyframes fadeIn {
+
+  0% { opacity: 0; transform: translateY(20px); }
+
+  100% { opacity: 1; transform: translateY(0); }
+
+}
+
+
+
+.card:hover {
+
+  transform: scale(1.08);
+
+  box-shadow: 0 15px 25px rgba(0,0,0,0.25);
+
+}
+
+
+
+/* Product Images */
+
+.card img {
+
+  width: 100%;
+
+  height: 240px;
+
+  object-fit: cover;
+
+  border-bottom: 2px solid rgba(255,192,203,0.6);
+
+  transition: transform 0.4s ease;
+
+}
+
+
+
+.card:hover img {
+
+  transform: scale(1.1);
+
+}
+
+
+
+/* Product Titles */
+
+.card h3 {
+
+  font-size: 1.4rem;
+
+  color: #ff4d88;
+
+  margin-top: 15px;
+
+  text-shadow: 1px 1px 3px rgba(255,192,203,0.5);
+
+}
+
+
+
+/* Product Description */
+
+.card p {
+
+  padding: 0 15px 20px;
+
+  font-size: 0.95rem;
+
+  color: #4a2e2e;
+
+}
+
+
+<!-- Floating Sticker -->
+
+<div class="sticker"></div>
+
+<!-- Floating Instagram Heart Button -->
+<a href="https://www.instagram.com/creative.embers/" target="_blank" class="insta-heart">
+  💖
+  <span class="insta-text">DM us your design 💬</span>
+</a>
+
+
+</body>
+
+</html>
+

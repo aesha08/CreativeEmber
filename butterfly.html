@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Butterfly Delight — CreativeEmbers</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="header-overlay"></div>
+  <h1>CreativeEmbers</h1>
+  <p>Handmade • Beaded • Unique Creations</p>
+</header>
+
+<section class="product-page">
+  <div class="product-gallery">
+    <div class="main-image-container">
+      <img id="mainImage" src="images/8.jpeg" alt="Butterfly Delight">
+      <div id="zoomBox"></div>
+    </div>
+    <div class="thumbs">
+      <img src="images/b1.jpeg" onclick="setImage(this)">
+      <img src="images/w1.jpeg" onclick="setImage(this)">
+      <img src="images/p1.jpeg" onclick="setImage(this)">
+    </div>
+  </div>
+
+  <div class="product-details">
+    <h2>Butterfly Delight</h2>
+    <table>
+      <tr><td><b>Type:</b></td><td>Bracelet + Necklace Set</td></tr>
+      <tr><td><b>Material:</b></td><td>Handmade Beads</td></tr>
+      <tr><td><b>Colors:</b></td><td>White, Black, Pink</td></tr>
+      <tr><td><b>Price:</b></td><td>₹150 / Pair</td></tr>
+    </table>
+
+    <div class="buttons">
+      <button onclick="addToCart('Butterfly Delight',150)">Add to Cart</button>
+      <button onclick="buyNow('Butterfly Delight',150)">Buy Now</button>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© <span id="year"></span> CreativeEmbers — Handmade with Love</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,608 @@
+/* GENERAL */
+header {
+  text-align: center;
+  padding: 25px;
+  font-size: 2rem;
+  font-weight: bold;
+  color: white;
+  background: rgba(255,182,193,0.35); /* Transparent pink overlay */
+  backdrop-filter: blur(6px);
+  background-image: url("5.jpeg");     /* Same header image */
+  background-size: cover;
+  background-position: center;
+  border-bottom: 2px solid rgba(255,255,255,0.4);
+}
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #fff6fa;
+  color: #444;
+  text-align: center;
+}
+
+header {
+  position: relative;
+  background: url('images/5.jpeg') center/cover no-repeat;
+  height: 250px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: white;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.4);
+}
+
+.header-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.35);
+}
+
+header h1 {
+  font-family: 'Great Vibes', cursive;
+  font-size: 3rem;
+  margin: 0;
+  z-index: 1;
+  position: relative;
+}
+
+header p {
+  font-size: 1.2rem;
+  position: relative;
+  z-index: 1;
+}
+
+footer {
+  margin-top: 50px;
+  padding: 20px;
+  background: #ffebf0;
+  color: #555;
+}
+
+/* PRODUCT GRID */
+#products {
+  padding: 50px 20px;
+}
+
+.product-grid {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.product {
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 4px 10px rgba(255,182,193,0.4);
+  overflow: hidden;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 240px;
+}
+
+.product:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 8px 20px rgba(255,182,193,0.6);
+}
+
+.product img {
+  width: 100%;
+  border-bottom: 2px solid #ffd0e1;
+}
+
+.product-info {
+  padding: 15px;
+}
+
+.product-info h3 {
+  margin: 5px 0;
+  color: #e35b8a;
+  font-family: 'Great Vibes', cursive;
+  font-size: 1.6em;
+}
+
+.product-info .price {
+  font-weight: bold;
+  color: #ff5a8a;
+}
+#about ul {
+  text-align: left;
+  max-width: 700px;
+  margin: 20px auto 0;
+  padding-left: 20px;
+  line-height: 1.6;
+  font-size: 1em;
+  color: #333;
+}
+
+#about ul li {
+  margin-bottom: 10px;
+}
+/* Full-page background */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-image: url('images/6.jpeg');
+  background-size: cover; /* can change to 'contain' or repeat if you want tiles */
+  background-position: center;
+  background-attachment: fixed;
+  color: #3b3b3b;
+  overflow-x: hidden;
+}
+
+/* Header */
+header {
+  position: relative;
+  text-align: center;
+  padding: 60px 10px 30px;
+  color: white;
+  backdrop-filter: blur(6px);
+  z-index: 2;
+}
+
+/* Top overlay using 5.jpeg */
+.header-overlay {
+  background: url('images/5.jpeg') center/cover no-repeat;
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0.25; /* transparency */
+  z-index: 1;
+}
+
+/* Brand name */
+header h1 {
+  font-family: 'Great Vibes', cursive;
+  font-size: 3em;
+  margin: 0;
+  position: relative;
+  z-index: 2;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.3);
+}
+
+header p {
+  position: relative;
+  z-index: 2;
+  margin-top: 5px;
+  font-size: 1em;
+}
+
+/* Floating sticker */
+.sticker {
+  position: absolute;
+  width: 80px;
+  opacity: 0.8;
+  animation: floatSticker 6s ease-in-out infinite alternate;
+  pointer-events: none;
+  top: 120px;
+  left: 60px;
+  z-index: 3;
+}
+
+@keyframes floatSticker {
+  0% { transform: translateY(0) rotate(0deg); opacity: 0.6; }
+  50% { transform: translateY(-20px) rotate(10deg); opacity: 1; }
+  100% { transform: translateY(0) rotate(-5deg); opacity: 0.6; }
+}
+
+/* Main Sections */
+main {
+  padding: 40px 20px;
+  position: relative;
+  z-index: 2;
+}
+
+/* Products section */
+#products {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+/* About Section */
+#about {
+  text-align: center;
+  padding: 40px 20px;
+  margin: 40px auto;
+  width: 85%;
+  background-color: rgba(255, 240, 245, 0.6);
+  border-radius: 20px;
+  backdrop-filter: blur(4px);
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+  background-color: rgba(255, 224, 240, 0.7);
+}
+
+/* Year script */.product-page {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.product-gallery {
+  position: relative;
+}
+
+.main-image-container {
+  position: relative;
+  width: 300px;
+  height: 300px;
+  overflow: hidden;
+  border-radius: 20px;
+}
+
+.main-image-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  cursor: crosshair;
+}
+
+#zoomBox {
+  position: absolute;
+  right: -340px;
+  top: 0;
+  width: 300px;
+  height: 300px;
+  border: 2px solid #ff8ab0;
+  background-repeat: no-repeat;
+  background-size: 600px 600px;
+  display: none;
+  border-radius: 15px;
+}
+
+.thumbs {
+  margin-top: 10px;
+}
+
+.thumbs img {
+  width: 70px;
+  border-radius: 10px;
+  margin: 5px;
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: 0.2s;
+}
+
+.thumbs img:hover {
+  border: 2px solid #ff8ab0;
+}
+
+.product-details {
+  max-width: 300px;
+  text-align: left;
+  background: rgba(255,255,255,0.7);
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(255,182,193,0.5);
+}
+
+.product-details h2 {
+  font-family: 'Great Vibes', cursive;
+  font-size: 2rem;
+  color: #d46a92;
+}
+
+.product-details table {
+  width: 100%;
+  margin-top: 10px;
+  font-size: 1em;
+}
+
+.product-details td {
+  padding: 5px;
+  vertical-align: top;
+}
+
+.product-details .buttons {
+  margin-top: 20px;
+}
+
+.product-details button {
+  background-color: #ffb6c1;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  margin-right: 10px;
+}
+
+.product-details button:hover {
+  background-color: #ff99b0;
+}
+
+/* CART PAGE */
+#cart-page {
+  padding: 50px 20px;
+  text-align: center;
+  background: url('images/6.jpeg') center/cover fixed no-repeat;
+  min-height: 80vh;
+}
+
+#cart-page h2 {
+  font-family: 'Great Vibes', cursive;
+  font-size: 2.5rem;
+  color: #d46a92;
+  margin-bottom: 30px;
+  text-shadow: 1px 1px 5px rgba(255,182,193,0.6);
+}
+
+#cart-container {
+  display: flex;
+  justify-content: center;
+  overflow-x: auto;
+}
+
+#cartTable {
+  width: 90%;
+  max-width: 700px;
+  border-collapse: collapse;
+  background: rgba(255,255,255,0.85);
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(255,182,193,0.4);
+}
+
+#cartTable th, #cartTable td {
+  padding: 15px;
+  border-bottom: 1px solid #f5c6d0;
+  color: #444;
+  font-size: 1.1rem;
+}
+
+#cartTable th {
+  background-color: #ffd6e0;
+  color: #d94f7a;
+}
+
+#cartTable td button {
+  background: none;
+  border: none;
+  color: #ff6f91;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+#cartTable td button:hover {
+  color: #d94f7a;
+}
+
+#cart-total {
+  margin-top: 30px;
+  font-size: 1.4rem;
+  color: #e35b8a;
+  font-weight: bold;
+}
+
+.cart-buttons {
+  margin-top: 40px;
+}
+
+.cart-buttons button {
+  background-color: #ffb6c1;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 25px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  margin: 10px;
+  font-size: 1rem;
+  transition: all 0.2s ease;
+}
+
+.cart-buttons button:hover {
+  background-color: #ff99b0;
+  transform: scale(1.05);
+}
+
+/* CART ICON */
+.cart-icon {
+  position: absolute;
+  top: 20px;
+  right: 30px; /* change to left: 30px; if you want it on left */
+  font-size: 1.6rem;
+  color: white;
+  text-decoration: none;
+  background: rgba(255,192,203,0.3);
+  padding: 8px 15px;
+  border-radius: 25px;
+  backdrop-filter: blur(5px);
+  transition: 0.3s;
+}
+
+.cart-icon:hover {
+  background: rgba(255,192,203,0.6);
+  transform: scale(1.1);
+}
+
+#cartCount {
+  background-color: #ff99b0;
+  color: white;
+  border-radius: 50%;
+  font-size: 0.9rem;
+  padding: 2px 8px;
+  margin-left: 4px;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  padding: 50px;
+}
+
+.product-card {
+  background: rgba(255, 240, 245, 0.8);
+  border-radius: 20px;
+  overflow: hidden;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(5px);
+}
+
+.product-card:hover {
+  transform: scale(1.06);
+  box-shadow: 0 12px 30px rgba(255, 182, 193, 0.4);
+}
+
+.product-card img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover img {
+  transform: scale(1.1);
+}
+
+.product-info {
+  padding: 20px;
+}
+
+.product-info h3 {
+  color: #ff80a6;
+  font-size: 1.3rem;
+  margin-bottom: 5px;
+}
+
+.product-info p {
+  color: #6d4b4b;
+  font-size: 0.95rem;
+  margin-bottom: 10px;
+}
+
+.product-info .price {
+  color: #ff4d88;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+/* Floating Instagram Heart Button */
+.insta-heart {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background: linear-gradient(135deg, #f9a8d4, #f472b6, #ec4899);
+  color: white;
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  font-size: 32px;
+  text-align: center;
+  line-height: 65px;
+  text-decoration: none;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+  transition: all 0.3s ease;
+  z-index: 1000;
+  overflow: hidden;
+}
+
+.insta-heart:hover {
+  width: 210px;
+  border-radius: 50px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+.insta-text {
+  position: absolute;
+  top: 50%;
+  left: 80px;
+  transform: translateY(-50%);
+  color: white;
+  font-size: 16px;
+  font-family: "Poppins", sans-serif;
+  opacity: 0;
+  white-space: nowrap;
+  transition: opacity 0.3s ease;
+}
+
+.insta-heart:hover .insta-text {
+  opacity: 1;
+}
+
+.insta-heart {
+  z-index: 999999; /* instead of 1000 */
+}
+
+background: linear-gradient(135deg, #ff4081, #e91e63);
+
+
+/* Floating Instagram Heart Button (adjusted for all screens) */
+.insta-heart {
+  position: fixed;
+  bottom: 80px;        /* lifted higher from the bottom */
+  right: 40px;         /* a little more to the center */
+  background: linear-gradient(135deg, #f9a8d4, #f472b6, #ec4899);
+  color: white;
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  font-size: 32px;
+  text-align: center;
+  line-height: 65px;
+  text-decoration: none;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+  transition: all 0.3s ease;
+  z-index: 999999;     /* ensures it stays above everything */
+  overflow: hidden;
+}
+
+.insta-heart:hover {
+  width: 210px;
+  border-radius: 50px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+.insta-text {
+  position: absolute;
+  top: 50%;
+  left: 80px;
+  transform: translateY(-50%);
+  color: white;
+  font-size: 16px;
+  font-family: "Poppins", sans-serif;
+  opacity: 0;
+  white-space: nowrap;
+  transition: opacity 0.3s ease;
+}
+
+.insta-heart:hover .insta-text {
+  opacity: 1;
+}
+
+/* 📱 Make sure it's visible on small screens too */
+@media (max-width: 768px) {
+  .insta-heart {
+    bottom: 100px;
+    right: 20px;
+    width: 55px;
+    height: 55px;
+    font-size: 28px;
+    line-height: 55px;
+  }
+
+  .insta-heart:hover {
+    width: 180px;
+  }
+
+  .insta-text {
+    left: 70px;
+    font-size: 14px;
+  }
+}
+

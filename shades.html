@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shades of Butterfly — CreativeEmbers</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="header-overlay"></div>
+  <h1>CreativeEmbers</h1>
+  <p>Handmade • Beaded • Unique Creations</p>
+</header>
+
+<section class="product-page">
+  <!-- Left side: gallery -->
+  <div class="product-gallery">
+    <div class="main-image-container">
+      <img id="mainImage" src="images/2.jpeg" alt="Shades of Butterfly">
+      <div id="zoomBox"></div>
+    </div>
+
+    <div class="thumbs">
+      <img src="images/b2.jpeg" onclick="setImage(this)">
+      <img src="images/p2.jpeg" onclick="setImage(this)">
+      <img src="images/p3.jpeg" onclick="setImage(this)">
+      <img src="images/b3.jpeg" onclick="setImage(this)">
+      <img src="images/w2.jpeg" onclick="setImage(this)">
+      <img src="images/r2.jpeg" onclick="setImage(this)">
+    </div>
+  </div>
+
+  <!-- Right side: details -->
+  <div class="product-details">
+    <h2>Shades of Butterfly</h2>
+    <table>
+      <tr><td><b>Type:</b></td><td>Bead Bracelet</td></tr>
+      <tr><td><b>Material:</b></td><td>Handmade Beads</td></tr>
+      <tr><td><b>Colors:</b></td><td>Purple, Pink, White, Blue, Red, Black</td></tr>
+      <tr><td><b>Necklace:</b></td><td>Not Included</td></tr>
+      <tr><td><b>Price:</b></td><td>₹100 / Bracelet</td></tr>
+    </table>
+
+    <div class="buttons">
+      <button onclick="addToCart('Shades of Butterfly',100)">Add to Cart</button>
+      <button onclick="buyNow('Shades of Butterfly',100)">Buy Now</button>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© <span id="year"></span> CreativeEmbers — Handmade with Love</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
